@@ -1,0 +1,64 @@
+# Sensitive data
+telegram_messages.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Exported data (may contain private channel information)
+exports/*.json
+export_progress.json
+download_progress.json
+
+# Downloaded media files
+media_downloads/
+downloads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# tdl data
+.tdl/
+tdl_file_storage/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+test_download/
+
+# Environment variables
+.env
+.env.local
+
+# Test files
+test_*.py
+demo_*.py
+*_output.txt
+*_demo_full.txt
+
+# Build artifacts
+*.tar.gz
+*.zip
